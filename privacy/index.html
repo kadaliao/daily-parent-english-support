@@ -47,31 +47,42 @@
 <body>
   <main>
     <h1>家里说英语隐私说明</h1>
-    <p class="date">更新日期：2026-07-05</p>
-    <p>家里说英语 / Daily Parent English 是一个本地优先的亲子英语陪伴 App。原生 iOS 版本不使用麦克风，不录音，也不做跟读、发音评分或语音识别。</p>
+    <p class="date">更新日期：2026-09-27（适用于 2.0 及之后的版本，包括 TestFlight 测试版）</p>
+    <p>家里说英语 / Daily Parent English 帮英语基础薄弱的父母练口语：用语音和 AI 演练育儿场景对话，把学到的表达记下来反复练。这一版会使用麦克风。</p>
 
-    <h2>本机保存的数据</h2>
-    <p>以下学习数据保存在用户设备本机：</p>
+    <h2>不需要账号</h2>
+    <p>App 不需要注册或登录，没有广告，也不做跨 App 追踪。</p>
+
+    <h2>只保存在手机上的数据</h2>
+    <p>以下数据只存在你的手机上，不上传到我们的服务器：</p>
     <ul>
-      <li>家庭档案</li>
-      <li>收藏</li>
-      <li>陪伴记录</li>
-      <li>显示模式</li>
-      <li>我的 AI 场景</li>
-      <li>StoreKit 诊断</li>
+      <li>家庭信息：你是妈妈还是爸爸、孩子的称呼和出生年月</li>
+      <li>学到的句子和词汇、每次在对话里说出来的记录、复习和练习记录</li>
+      <li>我的场景和场景建议</li>
+      <li>朗读声音等设置</li>
     </ul>
-    <p>用户可以在 App 的本地数据管理入口清空收藏、陪伴记录、我的 AI 场景和 StoreKit 诊断。家庭档案和显示模式会保留，方便继续使用。</p>
+    <p>删除 App 就会删除以上全部数据。</p>
 
-    <h2>AI 场景生成</h2>
-    <p>只有用户主动发起 AI 场景生成时，App 才会把用户输入的中文场景需求发送给我们维护的 AI 服务。</p>
-    <p>App 不会向 AI 服务发送孩子生日、家庭档案、收藏、陪伴记录、API Key 或其他本机学习数据。</p>
+    <h2>为完成你发起的功能而发送的数据</h2>
+    <p>App 通过我们维护的转发服务调用火山引擎（字节跳动旗下）的豆包语音和豆包大模型。只有你使用下面这些功能时才会发送数据：</p>
+    <ul>
+      <li><strong>对话（演一段、边带娃边问）：</strong>对话进行时，麦克风的声音实时发给豆包实时语音服务，用来识别你说的话并生成回应。同时发送场景内容、孩子的称呼和年龄、你是妈妈还是爸爸、几句今天要复习的表达，让 AI 扮演合适的角色。</li>
+      <li><strong>复盘、提示、翻译、拆关键词、场景建议、新建场景：</strong>把对话文字或相关的句子发给豆包大模型。</li>
+      <li><strong>朗读：</strong>把要读的英文句子或单词发给豆包语音合成，换回语音。</li>
+      <li><strong>复习里的「说出来」：</strong>手机支持时在手机上识别；不支持时由 Apple 的语音识别服务完成。识别结果和答案差得多时，把识别出的文字和标准答案发给豆包大模型判断意思。</li>
+    </ul>
+    <p>孩子的称呼和年龄只用来让 AI 演得像，不做其他用途，建议填小名或昵称。</p>
+
+    <h2>我们的服务保存什么</h2>
+    <p>转发服务不保存录音，也不保存你的学习数据。为了排查问题，服务的运行日志会记录对话的文字内容，只有开发者本人用来排查问题，不提供给其他人，服务更新时清除。</p>
+    <p>发给火山引擎的数据，按火山引擎的隐私政策和服务条款处理。</p>
 
     <h2>App Store 隐私回答依据</h2>
     <ul>
-      <li>Microphone: not collected or used.</li>
-      <li>User content: AI scene generation sends only the typed scene need text when the user requests generation.</li>
-      <li>Sensitive child or family profile data: not sent to the AI service.</li>
-      <li>Local learning data: stored on device and user-clearable.</li>
+      <li>Audio data: during a conversation, microphone audio is streamed through our relay to the speech provider (Volcengine Doubao) to run the conversation. We do not store recordings.</li>
+      <li>User content: conversation text and learned sentences are sent to the AI model for recaps, hints, translation and review, only when the user uses those features.</li>
+      <li>Child's nickname and age: sent with each conversation so the AI can play the right role. Not used for anything else.</li>
+      <li>No account, no advertising, no tracking. Learning data is stored on the device and removed when the app is deleted.</li>
     </ul>
 
     <p><a href="../support/">支持 / Support</a></p>
