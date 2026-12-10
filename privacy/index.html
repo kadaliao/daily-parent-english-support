@@ -121,7 +121,7 @@
     <h2>我们的服务保存什么</h2>
     <ul>
       <li><strong>录音：</strong>不保存。声音只在对话进行时实时转发。</li>
-      <li><strong>运行日志：</strong>为了排查问题，转发服务的运行日志会记录对话文字（你说的话被识别出的文字和教练的回答），以及提示、关键词等接口结果的片段。日志只有开发者本人能查看，不做备份，在服务重新部署时清空，目前没有固定的清除周期。日志不包含账号或设备标识。</li>
+      <li><strong>运行日志：</strong>为了排查问题，转发服务的运行日志会记录对话文字（你说的话被识别出的文字和教练的回答），以及提示、关键词等接口结果的片段；开始对话时还会记下孩子的月龄，复盘时会记下场景名称（可能是你自己写的「我的场景」标题）。日志只有开发者本人能查看，不做备份，在服务重新部署时清空，目前没有固定的清除周期。日志不包含账号或设备标识。</li>
       <li><strong>用量记录：</strong>每次对话记一行：模式、场景编号、时长、模型用量和费用、结束方式，不含对话内容，用于控制成本，长期保存。</li>
       <li><strong>朗读缓存：</strong>合成过的英文句子语音会缓存在服务器上，下次直接使用。</li>
     </ul>
@@ -156,7 +156,7 @@
         <li><strong>On your device only:</strong> whether you are mom or dad, your child's name or nickname and birthday, learned sentences and vocabulary, practice and review history, your own scenes and settings. Deleting the app deletes them.</li>
         <li><strong>Voice conversations:</strong> microphone audio is streamed in real time through our relay server to Alibaba Cloud Model Studio (Qwen-Omni realtime), or to Volcano Engine Doubao realtime speech if the relay is switched to it. Your child's nickname, age in months, whether you are mom or dad and the current scene are sent with it. Audio is not recorded or stored.</li>
         <li><strong>Recaps, hints, translation, vocabulary and scene generation:</strong> conversation text and related sentences are sent to the Doubao language model on Volcano Engine Ark. <strong>Read-aloud:</strong> English sentences are sent to Doubao text-to-speech.</li>
-        <li><strong>What our server keeps:</strong> no recordings. The relay's runtime log contains conversation text (what you said, as recognised, and the coach's replies) for troubleshooting; it holds no account or device identifier, is not backed up, and is cleared whenever the service is redeployed. A per-session usage line (mode, scene id, duration, tokens, cost, no content) is kept for cost control.</li>
+        <li><strong>What our server keeps:</strong> no recordings. The relay's runtime log contains conversation text (what you said, as recognised, and the coach's replies), the child's age in months at the start of a session, and the scene title on recaps (which can be a title you wrote) for troubleshooting; it holds no account or device identifier, is not backed up, and is cleared whenever the service is redeployed. A per-session usage line (mode, scene id, duration, tokens, cost, no content) is kept for cost control.</li>
         <li><strong>Location of processing:</strong> the relay and both providers process data in mainland China.</li>
         <li><strong>Children:</strong> the app is for parents and is not directed to children. The child's nickname and age are entered by the parent and used only so the coach can address the child and act their age.</li>
         <li><strong>Deletion:</strong> delete the app to remove all on-device data; email us to have the relay's runtime log cleared.</li>
